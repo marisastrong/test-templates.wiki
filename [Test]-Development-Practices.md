@@ -14,6 +14,6 @@ Weekly Sprint Planning
 - tests and close
 
 Issue Templates
-- some tasks are repeated over and over again.  Use a template to ensure you complete all the tasks required for a particular piece of work
+- some tasks are repeated over and over again.  Use a [issue template](https://github.com/marisastrong/test-templates/tree/master/.github/ISSUE_TEMPLATE) to ensure you complete all the tasks required for a particular piece of work
 - Some issues need to ensure specific information is captured to help developers address the issue.  Use the appropriate tempate for this
 - use default issues for anything else
