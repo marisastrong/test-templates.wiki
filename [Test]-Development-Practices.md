@@ -4,7 +4,7 @@ Development best practices at UC3.
 Each project will perform project management slightly differently so look here to get familiar with how your project is managed.
 
 Release practices
-- have a template that includes information about what to include in your release notes.
+- have a [template](https://github.com/marisastrong/test-templates/wiki/Release-Templates) that includes information about what to include in your release notes.
 - tag your release
 - have the release process documented
 
