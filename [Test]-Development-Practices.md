@@ -1,6 +1,5 @@
-Welcome to the test-templates wiki!
 
-Here is where we can communicate our development best practices at UC3.
+Development best practices at UC3.
 
 Each project will perform project management slightly differently so look here to get familiar with how your project is managed.
 
