@@ -31,28 +31,29 @@ Dryad
 
 Merritt
 ```
+#Service(s)
+
+#Servers affected
+
+#Description of Changes for this deployment
+
+#Infrastructure Changes to support software (ALB, EFS, etc)
+ 
+#Jenkins:
+## build name/number
+## build URL
+
+#github issue
+link to story
+
+#Use Case/Reason for Change
+
+#Source Code:
+link to github repo / pull request
+ 
 # Upgrade Steps
-- [ACTION REQUIRED]
--
+- [ ] action step 1
 
-# Breaking Changes
-- 
-- 
 
-# New Features
--
--
-
-# Bug Fixes
--
--
-
-# Improvements
--
--
-
-# Other Changes
--
--
 
 ```
